@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Up Service Tech — empréstimo pessoal e consignado 100% online. Simule parcelas, compare modalidades e solicite crédito em conta corrente ou poupança.">
+  <title>Up Service Tech — Empréstimos Bancários</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="topo">
+    <nav class="nav container">
+      <a href="#topo" class="logo">
+        <span class="logo-icon" aria-hidden="true">↑</span>
+        <span class="logo-text">Up Service <span>Tech</span></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#modalidades">Modalidades</a></li>
+        <li><a href="#beneficios">Benefícios</a></li>
+        <li><a href="#como-funciona">Como funciona</a></li>
+        <li><a href="#simulador">Simulador</a></li>
+        <li><a href="#faq">Dúvidas</a></li>
+        <li><a href="#solicitar" class="btn btn-nav">Solicitar empréstimo</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero-top" id="inicio">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <div class="hero-text">
+          <span class="hero-badge">Crédito pessoal seguro</span>
+          <h1>Empréstimo bancário com <em>agilidade</em> e confiança</h1>
+          <p class="hero-lead">Crédito pessoal e consignado direto em conta corrente ou poupança — sem burocracia, com CET transparente e parcelas fixas, como nos principais bancos digitais do mercado.</p>
+          <div class="hero-actions">
+            <a href="#solicitar" class="btn btn-primary">Preencher formulário</a>
+            <a href="#simulador" class="btn btn-outline">Simular parcelas</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <strong data-count="72">0</strong>
+              <span>meses de prazo máx.</span>
+            </div>
+            <div class="stat">
+              <strong data-count="1.65">0</strong>
+              <span>% taxa ref. a.m.*</span>
+            </div>
+            <div class="stat">
+              <strong data-count="70000">0</strong>
+              <span>até R$ em crédito</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-inner">
+            <h2>Pré-aprovado em minutos</h2>
+            <p>Preencha o formulário e receba uma proposta personalizada.</p>
+            <ul class="hero-card-list">
+              <li>Sem necessidade de justificar o uso</li>
+              <li>CET e IOF informados antes da assinatura</li>
+              <li>1ª parcela em até 90 dias*</li>
+              <li>Contrato digital e direito de arrependimento em 7 dias</li>
+            </ul>
+            <p class="hero-card-note">* Conforme análise de crédito e modalidade escolhida.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="como-funciona section section-alt" id="como-funciona">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-tag">Passo a passo</span>
+          <h2>Como funciona</h2>
+        </header>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num">01</span>
+            <div>
+              <h3>Preencha o formulário</h3>
+              <p>Informe seus dados pessoais, documentos e o valor desejado.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num">02</span>
+            <div>
+              <h3>Análise de crédito</h3>
+              <p>Nossa equipe avalia seu perfil e retorna com uma proposta.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num">03</span>
+            <div>
+              <h3>Assinatura digital</h3>
+              <p>Contrato enviado por e-mail para assinatura eletrônica segura.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num">04</span>
+            <div>
+              <h3>Dinheiro na conta</h3>
+              <p>Após aprovação, o valor é depositado na conta informada.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="modalidades section" id="modalidades">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-tag">Compare</span>
+          <h2>Empréstimo pessoal ou consignado?</h2>
+        </header>
+        <div class="compare-cards">
+          <article class="compare-card">
+            <h3>Empréstimo pessoal</h3>
+            <dl class="compare-dl">
+              <div><dt>Para quem</dt><dd>Pessoa física em geral (CLT, autônomo, aposentado)</dd></div>
+              <div><dt>Garantia</dt><dd>Sem garantia — análise de crédito e renda</dd></div>
+              <div><dt>Taxas</dt><dd>Personalizadas por perfil; em geral mais altas</dd></div>
+              <div><dt>Prazo</dt><dd>De 2 a 72 meses</dd></div>
+              <div><dt>Pagamento</dt><dd>Débito em conta, boleto ou PIX</dd></div>
+              <div><dt>1ª parcela</dt><dd>Carência de até 30 a 90 dias*</dd></div>
+              <div><dt>Uso do valor</dt><dd>Livre — reforma, dívidas, viagem, imprevistos</dd></div>
+            </dl>
+          </article>
+          <article class="compare-card compare-card-consignado">
+            <h3>Empréstimo consignado</h3>
+            <dl class="compare-dl">
+              <div><dt>Para quem</dt><dd>CLT, servidor público, INSS e beneficiários com margem</dd></div>
+              <div><dt>Garantia</dt><dd>Desconto automático em folha ou benefício</dd></div>
+              <div><dt>Taxas</dt><dd>Costumam ser menores (ex.: ~3% a.m. vs ~4,5% pessoal)</dd></div>
+              <div><dt>Prazo</dt><dd>Até 84 meses (CLT) ou 108 meses (INSS)*</dd></div>
+              <div><dt>Pagamento</dt><dd>Parcela descontada direto do salário/benefício</dd></div>
+              <div><dt>1ª parcela</dt><dd>Pode iniciar em até 3 meses (conforme modalidade)</dd></div>
+              <div><dt>Uso do valor</dt><dd>Livre — mesma flexibilidade de destinação</dd></div>
+            </dl>
+          </article>
+        </div>
+        <div class="compare-table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th scope="col">Característica</th>
+                <th scope="col">Empréstimo pessoal</th>
+                <th scope="col">Empréstimo consignado</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Para quem</th>
+                <td>Pessoa física em geral (CLT, autônomo, aposentado)</td>
+                <td>CLT, servidor público, INSS e beneficiários com margem</td>
+              </tr>
+              <tr>
+                <th scope="row">Garantia</th>
+                <td>Sem garantia — análise de crédito e renda</td>
+                <td>Desconto automático em folha ou benefício</td>
+              </tr>
+              <tr>
+                <th scope="row">Taxas</th>
+                <td>Personalizadas por perfil; em geral mais altas</td>
+                <td>Costumam ser menores (ex.: ~3% a.m. vs ~4,5% pessoal)</td>
+              </tr>
+              <tr>
+                <th scope="row">Prazo</th>
+                <td>De 2 a 72 meses</td>
+                <td>Até 84 meses (CLT) ou 108 meses (INSS)*</td>
+              </tr>
+              <tr>
+                <th scope="row">Pagamento</th>
+                <td>Débito em conta, boleto ou PIX</td>
+                <td>Parcela descontada direto do salário/benefício</td>
+              </tr>
+              <tr>
+                <th scope="row">1ª parcela</th>
+                <td>Carência de até 30 a 90 dias*</td>
+                <td>Pode iniciar em até 3 meses (conforme modalidade)</td>
+              </tr>
+              <tr>
+                <th scope="row">Uso do valor</th>
+                <td>Livre — reforma, dívidas, viagem, imprevistos</td>
+                <td>Livre — mesma flexibilidade de destinação</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">* Prazos e carências variam conforme perfil, convênio e regras do Banco Central. Consignado INSS exige confirmação biométrica no Meu INSS em até 5 dias.</p>
+        <div class="info-cards">
+          <article class="info-card">
+            <h3>CET — Custo Efetivo Total</h3>
+            <p>Indicador regulatório que inclui juros, IOF, tarifas e seguros. Sempre compare o CET antes de contratar — é o número mais fiel ao custo real do crédito.</p>
+          </article>
+          <article class="info-card">
+            <h3>Margem consignável</h3>
+            <p>Trabalhadores CLT: até 35% do salário líquido. Beneficiários INSS: limite de 40% (benefício previdenciário) ou 35% (assistencial), conforme regras vigentes.</p>
+          </article>
+          <article class="info-card">
+            <h3>Crédito responsável</h3>
+            <p>Simulação gratuita, sem compromisso. Parcelas fixas do início ao fim. Possibilidade de quitação antecipada com redução proporcional de juros.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="simulador section simulador-theme" id="simulador">
+      <div class="container simulador-grid">
+        <div class="simulador-info">
+          <span class="section-tag">Simulador</span>
+          <h2>Estime suas parcelas</h2>
+          <p>Ajuste valor e prazo como nos simuladores de Nubank, Itaú e Santander. A taxa final e o CET dependem da análise de crédito e da modalidade.</p>
+        </div>
+        <div class="simulador-panel">
+          <div class="sim-field">
+            <label for="simValor">Valor do empréstimo</label>
+            <input type="range" id="simValor" min="500" max="70000" step="500" value="10000">
+            <output id="simValorOut" for="simValor">R$ 10.000,00</output>
+          </div>
+          <div class="sim-field">
+            <label for="simPrazo">Prazo (meses)</label>
+            <input type="range" id="simPrazo" min="6" max="72" step="6" value="24">
+            <output id="simPrazoOut" for="simPrazo">24 meses</output>
+          </div>
+          <div class="sim-result">
+            <span>Parcela estimada</span>
+            <strong id="simParcela">R$ 487,32</strong>
+            <small>Taxa ref. pessoal: 1,49% a.m. | Consignado tende a ser menor — sujeito a análise</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq section" id="faq">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-tag">FAQ</span>
+          <h2>Perguntas frequentes</h2>
+          <p>As dúvidas mais comuns em sites de empréstimo pessoal e consignado, reunidas para você.</p>
+        </header>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Qual a diferença entre empréstimo pessoal e consignado?</summary>
+            <p>No pessoal, você paga por boleto ou débito em conta. No consignado, a parcela é descontada automaticamente do salário ou benefício INSS, o que reduz o risco para o banco e geralmente resulta em taxas menores.</p>
+          </details>
+          <details class="faq-item">
+            <summary>O que é CET e por que devo olhar esse número?</summary>
+            <p>O Custo Efetivo Total (CET) reúne juros, IOF, tarifas e demais encargos. É o indicador regulatório mais completo para comparar propostas — dois empréstimos com a mesma taxa de juros podem ter CETs diferentes.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Preciso comprovar para que vou usar o dinheiro?</summary>
+            <p>Não. Tanto o crédito pessoal quanto o consignado permitem uso livre do valor — organizar finanças, pagar contas, reformar ou realizar projetos pessoais.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Quanto tempo demora para o dinheiro cair na conta?</summary>
+            <p>Após aprovação e assinatura digital, muitas instituições creditam em minutos ou poucas horas, inclusive aos finais de semana. O prazo exato depende da análise e da modalidade.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Posso cancelar depois de contratar?</summary>
+            <p>Sim. Pelo Código de Defesa do Consumidor e regras bancárias, você pode desistir em até 7 dias corridos devolvendo o valor recebido e o IOF proporcional, se aplicável.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Negativado consegue empréstimo?</summary>
+            <p>Depende da análise de crédito. O consignado CLT costuma ser mais acessível por ter desconto em folha. Cada proposta é avaliada individualmente.</p>
+          </details>
+          <details class="faq-item">
+            <summary>A simulação me obriga a contratar?</summary>
+            <p>Não. Simular é gratuito e serve apenas para você conhecer parcelas, taxas e CET antes de tomar uma decisão.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="formulario section formulario-theme" id="solicitar">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-tag">Solicitação</span>
+          <h2>Formulário de empréstimo</h2>
+          <p>Todos os campos são obrigatórios. Campos marcados com <abbr title="obrigatório">*</abbr> devem ser preenchidos para enviar a solicitação.</p>
+        </header>
+
+        <form class="loan-form" id="loanForm" novalidate>
+          <fieldset class="form-section">
+            <legend>Dados pessoais</legend>
+            <div class="form-grid">
+              <div class="form-group form-group-full">
+                <label for="nome">Nome completo <abbr title="obrigatório">*</abbr></label>
+                <input type="text" id="nome" name="nome" autocomplete="name" required placeholder="Ex.: Maria Silva Santos">
+                <span class="error-msg" id="error-nome"></span>
+              </div>
+              <div class="form-group">
+                <label for="dataNascimento">Data de nascimento <abbr title="obrigatório">*</abbr></label>
+                <input type="date" id="dataNascimento" name="dataNascimento" required>
+                <span class="error-msg" id="error-dataNascimento"></span>
+              </div>
+              <div class="form-group">
+                <label for="estadoCivil">Estado civil <abbr title="obrigatório">*</abbr></label>
+                <select id="estadoCivil" name="estadoCivil" required>
+                  <option value="">Selecione</option>
+                  <option value="solteiro">Solteiro(a)</option>
+                  <option value="casado">Casado(a)</option>
+                  <option value="divorciado">Divorciado(a)</option>
+                  <option value="viuvo">Viúvo(a)</option>
+                  <option value="uniao-estavel">União estável</option>
+                </select>
+                <span class="error-msg" id="error-estadoCivil"></span>
+              </div>
+              <div class="form-group">
+                <label for="cpf">CPF <abbr title="obrigatório">*</abbr></label>
+                <input type="text" id="cpf" name="cpf" inputmode="numeric" maxlength="14" required placeholder="000.000.000-00" autocomplete="off">
+                <span class="error-msg" id="error-cpf"></span>
+              </div>
+              <div class="form-group">
+                <label for="rg">RG <abbr title="obrigatório">*</abbr></label>
+                <input type="text" id="rg" name="rg" maxlength="12" required placeholder="00.000.000-0" autocomplete="off">
+                <span class="error-msg" id="error-rg"></span>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-section">
+            <legend>Contato e endereço</legend>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="telefone">Telefone <abbr title="obrigatório">*</abbr></label>
+                <input type="tel" id="telefone" name="telefone" inputmode="tel" maxlength="15" required placeholder="(00) 00000-0000" autocomplete="tel">
+                <span class="error-msg" id="error-telefone"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">E-mail <abbr title="obrigatório">*</abbr></label>
+                <input type="email" id="email" name="email" required placeholder="seu@email.com" autocomplete="email">
+                <span class="error-msg" id="error-email"></span>
+              </div>
+              <div class="form-group form-group-full">
+                <label for="endereco">Endereço completo <abbr title="obrigatório">*</abbr></label>
+                <input type="text" id="endereco" name="endereco" required placeholder="Rua, número, bairro, cidade — UF, CEP">
+                <span class="error-msg" id="error-endereco"></span>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-section">
+            <legend>Dados bancários e empréstimo</legend>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="modalidade">Modalidade <abbr title="obrigatório">*</abbr></label>
+                <select id="modalidade" name="modalidade" required>
+                  <option value="">Selecione</option>
+                  <option value="pessoal">Empréstimo pessoal</option>
+                  <option value="consignado">Empréstimo consignado</option>
+                </select>
+                <span class="error-msg" id="error-modalidade"></span>
+              </div>
+              <div class="form-group">
+                <label for="tipoConta">Tipo de conta <abbr title="obrigatório">*</abbr></label>
+                <select id="tipoConta" name="tipoConta" required>
+                  <option value="">Selecione</option>
+                  <option value="corrente">Conta corrente</option>
+                  <option value="poupanca">Poupança</option>
+                </select>
+                <span class="error-msg" id="error-tipoConta"></span>
+              </div>
+              <div class="form-group">
+                <label for="valorEmprestimo">Valor do empréstimo <abbr title="obrigatório">*</abbr></label>
+                <input type="text" id="valorEmprestimo" name="valorEmprestimo" inputmode="decimal" required placeholder="R$ 0,00">
+                <span class="error-msg" id="error-valorEmprestimo"></span>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-section">
+            <legend>Proteção e seguros</legend>
+            <p class="form-section-desc">Proteja seu crédito e seu patrimônio. O seguro do empréstimo ajuda em imprevistos financeiros para manter suas parcelas em dia e preservar seu nome.</p>
+            <div class="form-grid">
+              <div class="form-group form-group-full">
+                <label for="seguroEmprestimo">Seguro do empréstimo <abbr title="obrigatório">*</abbr></label>
+                <select id="seguroEmprestimo" name="seguroEmprestimo" required>
+                  <option value="">Selecione</option>
+                  <option value="sim">Sim — quero proteger minhas parcelas</option>
+                  <option value="nao">Não — prefiro seguir sem seguro</option>
+                </select>
+                <p class="field-hint">Cobre situações como desemprego, incapacidade temporária ou imprevistos, conforme apólice contratada.</p>
+                <span class="error-msg" id="error-seguroEmprestimo"></span>
+              </div>
+            </div>
+            <div class="form-group form-group-full seguros-adicionais">
+              <span class="seguros-group-label" id="segurosLabel">Outros seguros de interesse <abbr title="obrigatório">*</abbr></span>
+              <p class="field-hint">Selecione ao menos uma opção que deseja simular.</p>
+              <div class="seguros-grid" id="segurosGrid" role="group" aria-labelledby="segurosLabel">
+                <label class="seguro-option">
+                  <input type="checkbox" name="seguros[]" value="vida" id="seguroVida" required>
+                  <span class="seguro-option-inner">
+                    <span class="seguro-option-icon" aria-hidden="true">🛡️</span>
+                    <span class="seguro-option-text">
+                      <strong>Seguro de vida</strong>
+                      <small>Proteção financeira para você e sua família</small>
+                    </span>
+                  </span>
+                </label>
+                <label class="seguro-option">
+                  <input type="checkbox" name="seguros[]" value="casa" id="seguroCasa">
+                  <span class="seguro-option-inner">
+                    <span class="seguro-option-icon" aria-hidden="true">🏠</span>
+                    <span class="seguro-option-text">
+                      <strong>Seguro residencial</strong>
+                      <small>Cobertura para sua casa e bens</small>
+                    </span>
+                  </span>
+                </label>
+                <label class="seguro-option">
+                  <input type="checkbox" name="seguros[]" value="carro" id="seguroCarro">
+                  <span class="seguro-option-inner">
+                    <span class="seguro-option-icon" aria-hidden="true">🚗</span>
+                    <span class="seguro-option-text">
+                      <strong>Seguro auto</strong>
+                      <small>Proteção para veículo contra sinistros</small>
+                    </span>
+                  </span>
+                </label>
+                <label class="seguro-option">
+                  <input type="checkbox" name="seguros[]" value="negocio" id="seguroNegocio">
+                  <span class="seguro-option-inner">
+                    <span class="seguro-option-icon" aria-hidden="true">💼</span>
+                    <span class="seguro-option-text">
+                      <strong>Seguro do seu negócio</strong>
+                      <small>Empresarial para MEI e PME</small>
+                    </span>
+                  </span>
+                </label>
+                <label class="seguro-option">
+                  <input type="checkbox" name="seguros[]" value="terceiros" id="seguroTerceiros">
+                  <span class="seguro-option-inner">
+                    <span class="seguro-option-icon" aria-hidden="true">👥</span>
+                    <span class="seguro-option-text">
+                      <strong>Seguro de terceiros</strong>
+                      <small>Responsabilidade civil e danos a terceiros</small>
+                    </span>
+                  </span>
+                </label>
+                <label class="seguro-option">
+                  <input type="checkbox" name="seguros[]" value="eletroeletronicos" id="seguroEletroeletronicos">
+                  <span class="seguro-option-inner">
+                    <span class="seguro-option-icon" aria-hidden="true">📱</span>
+                    <span class="seguro-option-text">
+                      <strong>Seguro eletroeletrônicos</strong>
+                      <small>Celular, notebook, TV e aparelhos em geral</small>
+                    </span>
+                  </span>
+                </label>
+              </div>
+              <span class="error-msg" id="error-segurosAdicionais"></span>
+            </div>
+          </fieldset>
+
+          <div class="form-consent">
+            <label class="checkbox-label">
+              <input type="checkbox" id="consentimento" name="consentimento" required>
+              <span>Autorizo o tratamento dos meus dados conforme a LGPD e declaro que as informações são verdadeiras.</span>
+            </label>
+            <span class="error-msg" id="error-consentimento"></span>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary btn-lg" id="submitBtn">
+              <span class="btn-text">Enviar solicitação</span>
+              <span class="btn-loader" aria-hidden="true"></span>
+            </button>
+            <button type="reset" class="btn btn-ghost">Limpar formulário</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="beneficios section" id="beneficios">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-tag">Por que escolher</span>
+          <h2>Benefícios do nosso crédito</h2>
+          <p>Soluções inspiradas nas melhores práticas de crédito digital do mercado brasileiro.</p>
+        </header>
+        <div class="cards-grid cards-grid-beneficios">
+          <article class="card card-benefit">
+            <div class="card-icon" aria-hidden="true">⚡</div>
+            <h3>Aprovação ágil</h3>
+            <p>Análise em até 48 h úteis — muitos bancos liberam o crédito em minutos após aprovação digital.</p>
+          </article>
+          <article class="card card-benefit">
+            <div class="card-icon" aria-hidden="true">🔒</div>
+            <h3>100% digital e seguro</h3>
+            <p>Contratação online, assinatura eletrônica, LGPD e validação biométrica quando exigida (INSS).</p>
+          </article>
+          <article class="card card-benefit">
+            <div class="card-icon" aria-hidden="true">📊</div>
+            <h3>CET transparente</h3>
+            <p>Você vê juros, IOF e valor total antes de assinar — sem taxas ocultas ou cobrança prévia.</p>
+          </article>
+          <article class="card card-benefit">
+            <div class="card-icon" aria-hidden="true">🏦</div>
+            <h3>Depósito na conta</h3>
+            <p>Valor creditado em conta corrente ou poupança, inclusive finais de semana em muitas instituições.</p>
+          </article>
+          <article class="card card-benefit">
+            <div class="card-icon" aria-hidden="true">📅</div>
+            <h3>Parcelas fixas</h3>
+            <p>Previsibilidade do início ao fim do contrato, com opção de pagamento antecipado.</p>
+          </article>
+          <article class="card card-benefit">
+            <div class="card-icon" aria-hidden="true">✅</div>
+            <h3>Sem justificar uso</h3>
+            <p>Use como quiser: quitar dívidas, reformar, investir ou cobrir imprevistos — sem comprovação de destino.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="documentos section section-alt" id="documentos">
+      <div class="container documentos-grid">
+        <div class="documentos-info">
+          <span class="section-tag">Requisitos</span>
+          <h2>Documentos e quem pode contratar</h2>
+          <p>Lista baseada nos requisitos divulgados por bancos e financeiras para crédito pessoal e consignado.</p>
+          <ul class="doc-list">
+            <li>Documento oficial com foto (RG ou CNH)</li>
+            <li>CPF regular</li>
+            <li>Comprovante de residência atualizado</li>
+            <li>Comprovante de renda (holerite, extrato ou declaração MEI)</li>
+            <li>Dados bancários para depósito do valor</li>
+          </ul>
+        </div>
+        <div class="requisitos-panel">
+          <h3>Quem pode solicitar</h3>
+          <ul class="requisitos-list">
+            <li>Maiores de 18 anos</li>
+            <li>Renda comprovada ou margem consignável disponível</li>
+            <li>Trabalhadores CLT, autônomos e aposentados/pensionistas</li>
+            <li>Com ou sem conta no banco — conforme análise</li>
+            <li>Restrição no nome: análise caso a caso</li>
+          </ul>
+          <div class="requisitos-highlight">
+            <strong>Valores de referência do mercado</strong>
+            <p>De R$ 500 a R$ 70.000 (pessoal) · Prazo de 6 a 72 meses · Simulação gratuita, sem obrigação de contratar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#topo" class="logo">
+          <span class="logo-icon" aria-hidden="true">↑</span>
+          <span class="logo-text">Up Service <span>Tech</span></span>
+        </a>
+        <p>Up Service Tech — crédito responsável para pessoas físicas. Consulte condições antes de contratar.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Links</h4>
+        <ul>
+          <li><a href="#modalidades">Modalidades</a></li>
+          <li><a href="#beneficios">Benefícios</a></li>
+          <li><a href="#documentos">Documentos</a></li>
+          <li><a href="#faq">Dúvidas</a></li>
+          <li><a href="#solicitar">Solicitar</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Atendimento</h4>
+        <p>0800 000 0000</p>
+        <p>seg. a sex., 8h às 18h</p>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>&copy; 2026 Up Service Tech. Crédito sujeito à análise e aprovação. Taxas e CET personalizados por perfil.</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="successModal" role="dialog" aria-labelledby="modalTitle" aria-modal="true" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-content">
+      <div class="modal-icon" aria-hidden="true">✓</div>
+      <h2 id="modalTitle">Solicitação enviada!</h2>
+      <p id="modalMessage">Recebemos seus dados. Em breve entraremos em contato pelo e-mail informado.</p>
+      <button type="button" class="btn btn-primary" data-close-modal>Fechar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
