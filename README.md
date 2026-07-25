@@ -1,10 +1,9 @@
 📌 ## UP service tech - Serviços e tecnologia 
 
-🌐 ## Website Link do projeto online 
-https://upservicetech.vercel.app/
+🌐 ## Website Link do projeto online https://upservicetech.vercel.app/
 
 📂 ## Repositório
-https://github.com//JorgeRamalho/Pharmadroga
+https://github.com//JorgeRamalho/Upservicetech 
 
 💻 ## Tecnologias
 Html Css JavaScript React Typescript Node.js 
