@@ -1,9 +1,9 @@
-📌 ## UP service tech - Serviços e tecnologia 
+📌 ## Up Service Tech 💻 - Serviços e tecnologia 
 
 🌐 ## Website Link do projeto online https://upservicetech.vercel.app/
 
 📂 ## Repositório
-https://github.com//JorgeRamalho/Upservicetech 
+https://github.com//JorgeRamalho/Upservicetech.git
 
 💻 ## Tecnologias
 Html Css JavaScript React Typescript Node.js 
